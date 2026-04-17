@@ -103,20 +103,6 @@ Key SQL concepts used:
 
 ---
 
-## 🚀 How to Run
-
-1. Import dataset into PostgreSQL
-2. Run SQL script:
-```sql
-\i pan_validation.sql
-```
-3. View results:
-- Cleaned dataset
-- Validation output
-- Summary report
-
----
-
 ## 💡 Key Learnings
 - Data cleaning in SQL
 - Writing validation logic using SQL
@@ -130,10 +116,6 @@ Key SQL concepts used:
 - Build API for real-time PAN validation
 - Extend validation to other ID formats
 
----
-
-## 👨‍💻 Author
-Yasin
 
 ---
 
